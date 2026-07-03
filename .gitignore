@@ -3,3 +3,9 @@
 .vscode/
 *.swp
 *.swo
+
+# Local machine setup notes (do not publish)
+PROXY-SETUP.md
+*-local.md
+.env
+.env.*
